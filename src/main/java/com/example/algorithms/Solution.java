@@ -1,5 +1,8 @@
 package com.example.algorithms;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class Solution {
     /*
      * Giả sử max là 1 cột đầu và cuối, Mục tiêu là tìm ra 2 cột có độ dài lớn min của 2 cột đầu
@@ -57,18 +60,26 @@ public class Solution {
     }
 
     public String[] similarPrefix(String str1, String str2) {
+        List<String> result = new ArrayList<>();
         for (int i = 0; i < str1.length(); i++) {
             if (str2.indexOf(str1.charAt(i)) != -1) {
+                String element = "";
                 int j = i;
-                while ((j - i) < str2.length()) {
+                while ((j - i) < str2.length() && j < str1.length()) {
                     if (str2.indexOf(str1.charAt(j)) != -1) {
-                        System.out.println(str1.charAt(j));
+                        element += str1.charAt(j);
+                    } else {
+                        break;
                     }
                     j++;
                 }
+                i = j;
+                result.add(element);
             }
         }
 
-        return new String[] {"owerfl", "owfl", "ightfl"};
+        System.out.println(result.toString());
+
+        return result.toArray(new String[result.size()]);
     }
 }
