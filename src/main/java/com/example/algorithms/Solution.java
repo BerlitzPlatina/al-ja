@@ -46,16 +46,13 @@ public class Solution {
     }
 
     public String longestCommonPrefix(String[] strs) {
-        if (strs.length == 0)
-            return "";
-        if (strs.length == 1)
-            return strs[0];
         String prefix = strs[0];
-        for (int i = 1; i < strs[0].toString().length(); i++) {
-            strs[1].indexOf(prefix);
+        for (int index = 1; index < strs.length; index++) {
+            while (strs[index].indexOf(prefix) != 0) {
+                prefix = prefix.substring(0, prefix.length() - 1);
+                System.out.println(strs[index].indexOf(prefix));
+            }
         }
-
-
         return prefix;
     }
 
@@ -63,18 +60,18 @@ public class Solution {
         List<String> result = new ArrayList<>();
         for (int i = 0; i < str1.length(); i++) {
             if (str2.indexOf(str1.charAt(i)) != -1) {
-                String element = "";
+                StringBuilder element = new StringBuilder();
                 int j = i;
                 while ((j - i) < str2.length() && j < str1.length()) {
                     if (str2.indexOf(str1.charAt(j)) != -1) {
-                        element += str1.charAt(j);
+                        element.append(str1.charAt(j));
                     } else {
                         break;
                     }
                     j++;
                 }
                 i = j;
-                result.add(element);
+                result.add(element.toString());
             }
         }
 
