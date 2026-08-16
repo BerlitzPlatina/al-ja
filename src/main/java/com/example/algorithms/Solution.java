@@ -79,4 +79,15 @@ public class Solution {
 
         return result.toArray(new String[result.size()]);
     }
+
+    public List<List<Integer>> threeSum(int[] nums) {
+        for (int i : nums) {
+            System.out.println(i);
+        }
+        return null;
+    }
+
+    public int calSum(int num, int sum, int[] nums) {
+        return sum - num;
+    }
 }

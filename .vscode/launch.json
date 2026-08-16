@@ -6,6 +6,34 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Assignment",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.learn.Assignment",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
+            "name": "LambdaApplyMethod",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.learn.LambdaApplyMethod",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
+            "name": "PassObject",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.learn.PassObject",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
+            "name": "Assignment",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.Assignment",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
             "name": "Current File",
             "request": "launch",
             "mainClass": "${file}"
