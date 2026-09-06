@@ -6,6 +6,41 @@
     "configurations": [
         {
             "type": "java",
+            "name": "LengthOfLastWord",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.string.LengthOfLastWord",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
+            "name": "StrStr",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.string.StrStr",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
+            "name": "ValidParentheses",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.string.ValidParentheses",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
+            "name": "AddTwoNumbers",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.learn.array.AddTwoNumbers",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
+            "name": "TwoSum",
+            "request": "launch",
+            "mainClass": "com.example.algorithms.learn.TwoSum",
+            "projectName": "algorithms"
+        },
+        {
+            "type": "java",
             "name": "MergeIntervals",
             "request": "launch",
             "mainClass": "com.example.algorithms.learn.MergeIntervals",
